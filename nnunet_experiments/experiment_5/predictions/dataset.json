@@ -1,0 +1,114 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "AV": 1,
+        "MV": 2,
+        "AO": 3,
+        "LA": 4,
+        "LV": 5,
+        "myocardium": 6,
+        "excised_myocardium": 7
+    },
+    "numTraining": 22,
+    "file_ending": ".nii.gz",
+    "training": [
+        {
+            "image": "./imagesTr/10_0000.nii.gz",
+            "label": "./labelsTr/10.nii.gz"
+        },
+        {
+            "image": "./imagesTr/11_0000.nii.gz",
+            "label": "./labelsTr/11.nii.gz"
+        },
+        {
+            "image": "./imagesTr/12_0000.nii.gz",
+            "label": "./labelsTr/12.nii.gz"
+        },
+        {
+            "image": "./imagesTr/13_0000.nii.gz",
+            "label": "./labelsTr/13.nii.gz"
+        },
+        {
+            "image": "./imagesTr/15_0000.nii.gz",
+            "label": "./labelsTr/15.nii.gz"
+        },
+        {
+            "image": "./imagesTr/16_0000.nii.gz",
+            "label": "./labelsTr/16.nii.gz"
+        },
+        {
+            "image": "./imagesTr/22_0000.nii.gz",
+            "label": "./labelsTr/22.nii.gz"
+        },
+        {
+            "image": "./imagesTr/23_0000.nii.gz",
+            "label": "./labelsTr/23.nii.gz"
+        },
+        {
+            "image": "./imagesTr/3_0000.nii.gz",
+            "label": "./labelsTr/3.nii.gz"
+        },
+        {
+            "image": "./imagesTr/31_0000.nii.gz",
+            "label": "./labelsTr/31.nii.gz"
+        },
+        {
+            "image": "./imagesTr/33_0000.nii.gz",
+            "label": "./labelsTr/33.nii.gz"
+        },
+        {
+            "image": "./imagesTr/35_0000.nii.gz",
+            "label": "./labelsTr/35.nii.gz"
+        },
+        {
+            "image": "./imagesTr/37_0000.nii.gz",
+            "label": "./labelsTr/37.nii.gz"
+        },
+        {
+            "image": "./imagesTr/39_0000.nii.gz",
+            "label": "./labelsTr/39.nii.gz"
+        },
+        {
+            "image": "./imagesTr/40_0000.nii.gz",
+            "label": "./labelsTr/40.nii.gz"
+        },
+        {
+            "image": "./imagesTr/45_0000.nii.gz",
+            "label": "./labelsTr/45.nii.gz"
+        },
+        {
+            "image": "./imagesTr/46_0000.nii.gz",
+            "label": "./labelsTr/46.nii.gz"
+        },
+        {
+            "image": "./imagesTr/47_0000.nii.gz",
+            "label": "./labelsTr/47.nii.gz"
+        },
+        {
+            "image": "./imagesTr/48_0000.nii.gz",
+            "label": "./labelsTr/48.nii.gz"
+        },
+        {
+            "image": "./imagesTr/5_0000.nii.gz",
+            "label": "./labelsTr/5.nii.gz"
+        },
+        {
+            "image": "./imagesTr/7_0000.nii.gz",
+            "label": "./labelsTr/7.nii.gz"
+        },
+        {
+            "image": "./imagesTr/9_0000.nii.gz",
+            "label": "./labelsTr/9.nii.gz"
+        }
+    ],
+    "test": [
+        "./imagesTs/17_0000.nii.gz",
+        "./imagesTs/18_0000.nii.gz",
+        "./imagesTs/24_0000.nii.gz",
+        "./imagesTs/34_0000.nii.gz",
+        "./imagesTs/42_0000.nii.gz"
+    ]
+}

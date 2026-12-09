@@ -1,0 +1,11 @@
+ Mean Dice Score per Class (ordered):
+AV                    0.7119
+MV                    0.7459
+AO                    0.9238
+LA                    0.9409
+LV                    0.9548
+myocardium            0.9184
+excised_myocardium    0.6914
+dtype: float64
+
+ Overall Mean Dice (all classes, all patients): 0.841

@@ -1,0 +1,9 @@
+# Original environment was not pinned; these are direct script dependencies.
+nibabel
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+tqdm
+nnunetv2
